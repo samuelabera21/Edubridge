@@ -355,7 +355,38 @@ export default function LoginPage() {
     return (
         <div className="w-full text-black">
             <h1 className="text-3xl font-bold mb-2">Welcome Back</h1>
-            <p className="text-gray-500 mb-6">Sign in to your EduBridge account</p>
+            <p className="text-gray-500 mb-5">Sign in to your EduBridge account</p>
+
+            {/* Demo / Evaluator Credentials Banner */}
+            <div className="mb-5 p-3.5 bg-gradient-to-r from-sky-50 to-indigo-50/40 border border-sky-200/80 rounded-xl text-xs text-slate-700 shadow-2xs">
+                <div className="flex items-center justify-between mb-2">
+                    <span className="inline-flex items-center gap-1.5 font-bold text-[#184973]">
+                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Demo & Evaluator Access
+                    </span>
+                    <button
+                        type="button"
+                        onClick={() => {
+                            setUsername("federal.admin@edubridge.gov.et");
+                            setPassword("Federal@2026!");
+                            setError("");
+                        }}
+                        className="text-[11px] font-semibold text-[#4085b3] hover:text-[#184973] hover:underline px-2.5 py-1 rounded-md bg-white border border-sky-200 transition-colors shadow-2xs cursor-pointer"
+                    >
+                        Auto-fill credentials
+                    </button>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] text-slate-600 bg-white/80 p-2.5 rounded-lg border border-sky-100 font-mono">
+                    <div>
+                        <span className="text-slate-400 block font-sans text-[10px] uppercase tracking-wider">Email</span>
+                        <span className="text-slate-800 select-all font-semibold">federal.admin@edubridge.gov.et</span>
+                    </div>
+                    <div>
+                        <span className="text-slate-400 block font-sans text-[10px] uppercase tracking-wider">Password</span>
+                        <span className="text-slate-800 select-all font-semibold">Federal@2026!</span>
+                    </div>
+                </div>
+            </div>
 
             {error && (
                 <div className="bg-red-50 text-red-600 p-3 rounded-lg mb-6 text-sm border border-red-200 flex items-start space-x-2 animate-fade-in">

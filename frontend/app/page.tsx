@@ -125,9 +125,29 @@ export default function LandingPage() {
                         <span className="text-sky-100 font-light text-2xl sm:text-3xl md:text-4xl">ትምህርት ለሁሉም!</span>
                     </h1>
 
-                    <p className="text-base sm:text-lg text-sky-50 mb-8 max-w-lg leading-relaxed opacity-0 animate-[fade-in_1s_ease-out_0.6s_forwards]">
+                    <p className="text-base sm:text-lg text-sky-50 mb-6 max-w-lg leading-relaxed opacity-0 animate-[fade-in_1s_ease-out_0.6s_forwards]">
                         The official, secure platform connecting schools, regions, and the federal ministry to streamline education management across Ethiopia.
                     </p>
+
+                    {/* Evaluator & Demo Access Badge */}
+                    <div className="mb-8 p-3.5 bg-white/10 backdrop-blur-md rounded-xl border border-white/20 text-white max-w-lg opacity-0 animate-[fade-in_1s_ease-out_0.7s_forwards]">
+                        <div className="flex items-center justify-between text-xs mb-1.5">
+                            <span className="font-semibold flex items-center gap-1.5 text-sky-100">
+                                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                                Demo & Evaluator Access
+                            </span>
+                            <Link
+                                href="/login"
+                                className="text-[11px] font-semibold text-white hover:text-sky-200 underline flex items-center gap-0.5"
+                            >
+                                Sign In &rarr;
+                            </Link>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-sky-100 font-mono">
+                            <div>Email: <span className="font-medium text-white select-all">federal.admin@edubridge.gov.et</span></div>
+                            <div>Password: <span className="font-medium text-white select-all">Federal@2026!</span></div>
+                        </div>
+                    </div>
 
                     {/* Mobile Get Started Button (Visible on mobile/tablet screens) */}
                     <div className="lg:hidden opacity-0 animate-[fade-in-up_1s_ease-out_0.8s_forwards]">
@@ -264,6 +284,29 @@ export default function LandingPage() {
                         >
                             Sign In to Portal
                         </Link>
+                    </div>
+
+                    {/* Evaluator Demo Credentials Card */}
+                    <div className="mt-8 max-w-md mx-auto p-4 bg-sky-50/70 border border-sky-200/80 rounded-xl text-left shadow-2xs">
+                        <div className="flex items-center justify-between mb-2">
+                            <span className="text-xs font-bold text-[#184973] flex items-center gap-1.5">
+                                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                                Demo / Evaluator Credentials
+                            </span>
+                            <span className="text-[10px] font-semibold uppercase tracking-wider text-sky-700 bg-sky-100 px-2 py-0.5 rounded">
+                                Federal Admin
+                            </span>
+                        </div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 font-mono text-xs text-slate-700 bg-white/90 p-2.5 rounded-lg border border-sky-100">
+                            <div>
+                                <span className="text-slate-400 block font-sans text-[10px] uppercase">Email</span>
+                                <span className="font-semibold text-slate-800 select-all">federal.admin@edubridge.gov.et</span>
+                            </div>
+                            <div>
+                                <span className="text-slate-400 block font-sans text-[10px] uppercase">Password</span>
+                                <span className="font-semibold text-slate-800 select-all">Federal@2026!</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>

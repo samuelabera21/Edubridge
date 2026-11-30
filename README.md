@@ -8,6 +8,12 @@
 
 > **EduBridge** is an enterprise-grade, school-centered education management and hierarchical governance platform designed for the Ethiopian national educational ecosystem. It digitizes daily school operations — from period attendance and batch mark-sheet verification to curriculum distribution and AI study tutoring — while enabling automated bottom-up data aggregation and top-down policy dissemination across **Federal, Regional, Zone, Woreda, and School** administrative tiers.
 
+> ⚡ **Quick Evaluator & Mentor Sign-In**:
+> - **Sign-In Portal**: [https://edubridge-olive.vercel.app/login](https://edubridge-olive.vercel.app/login)
+> - **Demo Email**: `federal.admin@edubridge.gov.et`
+> - **Demo Password**: `Federal@2026!`
+> - *(💡 Tip: Click the **"Auto-fill credentials"** button on the login page for 1-click test access!)*
+
 ---
 
 ## 🚀 Live Evaluation & Instant Demo Access
