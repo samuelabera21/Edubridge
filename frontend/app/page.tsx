@@ -297,14 +297,14 @@ export default function LandingPage() {
                                 Federal Admin
                             </span>
                         </div>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 font-mono text-xs text-slate-700 bg-white/90 p-2.5 rounded-lg border border-sky-100">
-                            <div>
-                                <span className="text-slate-400 block font-sans text-[10px] uppercase">Email</span>
-                                <span className="font-semibold text-slate-800 select-all">federal.admin@edubridge.gov.et</span>
+                        <div className="space-y-2 text-xs text-slate-700 bg-white/90 p-3 rounded-lg border border-sky-100">
+                            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                                <span className="text-slate-400 font-sans text-[10px] uppercase tracking-wider font-semibold">Email</span>
+                                <span className="font-semibold font-mono text-slate-800 select-all break-all sm:break-normal">federal.admin@edubridge.gov.et</span>
                             </div>
-                            <div>
-                                <span className="text-slate-400 block font-sans text-[10px] uppercase">Password</span>
-                                <span className="font-semibold text-slate-800 select-all">Federal@2026!</span>
+                            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 border-t border-slate-100 pt-2">
+                                <span className="text-slate-400 font-sans text-[10px] uppercase tracking-wider font-semibold">Password</span>
+                                <span className="font-semibold font-mono text-slate-800 select-all">Federal@2026!</span>
                             </div>
                         </div>
                     </div>

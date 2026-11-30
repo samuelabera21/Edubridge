@@ -376,14 +376,14 @@ export default function LoginPage() {
                         Auto-fill credentials
                     </button>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] text-slate-600 bg-white/80 p-2.5 rounded-lg border border-sky-100 font-mono">
-                    <div>
-                        <span className="text-slate-400 block font-sans text-[10px] uppercase tracking-wider">Email</span>
-                        <span className="text-slate-800 select-all font-semibold">federal.admin@edubridge.gov.et</span>
+                <div className="space-y-1.5 text-[11px] text-slate-600 bg-white/80 p-2.5 rounded-lg border border-sky-100">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                        <span className="text-slate-400 font-sans text-[10px] uppercase tracking-wider font-semibold">Email</span>
+                        <span className="text-slate-800 select-all font-semibold font-mono break-all sm:break-normal">federal.admin@edubridge.gov.et</span>
                     </div>
-                    <div>
-                        <span className="text-slate-400 block font-sans text-[10px] uppercase tracking-wider">Password</span>
-                        <span className="text-slate-800 select-all font-semibold">Federal@2026!</span>
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 border-t border-slate-100 pt-1.5">
+                        <span className="text-slate-400 font-sans text-[10px] uppercase tracking-wider font-semibold">Password</span>
+                        <span className="text-slate-800 select-all font-semibold font-mono">Federal@2026!</span>
                     </div>
                 </div>
             </div>
